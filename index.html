@@ -4,33 +4,30 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mesai Research</title>
-<meta name="description" content="Mesai Araştırma ve Danışmanlık Limited Şirketi. Research and consultancy services for companies and institutions.">
+<meta name="description" content="Mesai Araştırma ve Danışmanlık Limited Şirketi. Advanced specialized computational analysis, monitoring, and software systems.">
 <link rel="canonical" href="https://mesai.dev/">
 <meta property="og:title" content="Mesai Research">
-<meta property="og:description" content="Research and consultancy services for companies and institutions.">
+<meta property="og:description" content="Advanced specialized computational analysis, monitoring, and software systems.">
 <meta property="og:url" content="https://mesai.dev/">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23f5f3ef'/><text x='16' y='24' font-family='Georgia,serif' font-size='22' fill='%231a1a1a' text-anchor='middle'>M</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Castoro&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Castoro&family=IBM+Plex+Sans:wght@400&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
 <style>
   /* Mesai Research — house style carried over from earlymarker.bio:
-     paper #f5f3ef · ink #1a1a1a · body #3d3d3d · muted #7a7a7a
-     rule #d7d2c7 · oxblood #8b2500 · Castoro + IBM Plex.
-     Composition: one quiet column, type and whitespace, no boxes. */
+     paper #f5f3ef · ink #1a1a1a · body #3d3d3d · rule #d7d2c7 · oxblood #8b2500
+     Castoro + IBM Plex. One centred block, nothing else. */
 
   :root {
     --paper: #f5f3ef;
     --ink: #1a1a1a;
     --body: #3d3d3d;
-    --muted: #7a7a7a;
     --rule: #d7d2c7;
     --ox: #8b2500;
     --serif: 'Castoro', Georgia, 'Times New Roman', serif;
     --sans: 'IBM Plex Sans', -apple-system, 'Helvetica Neue', Arial, sans-serif;
     --mono: 'IBM Plex Mono', 'SFMono-Regular', Menlo, monospace;
-    --measure: 760px;
   }
 
   *, *::before, *::after { box-sizing: border-box; }
@@ -46,141 +43,57 @@
     -webkit-font-smoothing: antialiased;
     text-rendering: optimizeLegibility;
     display: flex;
-    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem 28px;
   }
 
   ::selection { background: var(--ox); color: var(--paper); }
 
-  a { color: var(--ink); text-decoration: none; }
-  a:focus-visible { outline: 2px solid var(--ox); outline-offset: 3px; }
-
-  h1 {
-    font-family: var(--serif);
-    font-weight: 400;
-    color: var(--ink);
-    margin: 0;
-    letter-spacing: -0.005em;
-  }
-
-  .nav { border-bottom: 1px solid var(--rule); }
-
-  .nav-inner {
-    max-width: var(--measure);
-    margin: 0 auto;
-    padding: 20px 28px 18px;
-  }
-
-  .nav-word {
-    font-family: var(--serif);
-    font-size: 1.2rem;
-    color: var(--ink);
-  }
-
   main {
-    flex: 1 0 auto;
-    max-width: var(--measure);
-    width: 100%;
-    margin: 0 auto;
-    padding: 0 28px;
+    max-width: 34rem;
+    text-align: center;
   }
 
-  .hero { padding: 15vh 0 12vh; }
-
-  .hero h1 {
-    font-size: clamp(2.1rem, 5.4vw, 3.5rem);
-    line-height: 1.14;
-    max-width: 17ch;
-    margin: 0;
-  }
-
-  .rule-ox {
-    width: 52px;
-    height: 2px;
-    background: var(--ox);
-    border: 0;
-    margin: 30px 0;
-  }
-
-  .hero .sub {
-    font-size: 1.12rem;
-    line-height: 1.6;
-    color: var(--body);
-    max-width: 52ch;
-    margin: 0;
-  }
-
-  .label {
-    font-family: var(--mono);
-    font-size: 10.5px;
-    font-weight: 500;
-    letter-spacing: 0.2em;
-    text-transform: uppercase;
-    color: var(--muted);
-    margin: 46px 0 10px;
-  }
-
-  .contact-mail {
-    font-family: var(--mono);
-    font-size: 14px;
-    letter-spacing: 0.02em;
-    color: var(--ink);
-    margin: 0;
-  }
-
-  .contact-mail a { border-bottom: 1px solid var(--rule); padding-bottom: 2px; }
-  .contact-mail a:hover { color: var(--ox); border-bottom-color: var(--ox); }
-
-  .footer { border-top: 1px solid var(--rule); }
-
-  .footer-inner {
-    max-width: var(--measure);
-    margin: 0 auto;
-    padding: 44px 28px 40px;
-    display: flex;
-    justify-content: space-between;
-    gap: 28px;
-    flex-wrap: wrap;
-  }
-
-  .footer-word {
+  .word {
     font-family: var(--serif);
-    font-size: 1.1rem;
+    font-size: 1.5rem;
+    line-height: 1.2;
     color: var(--ink);
+    margin: 0 0 1.5rem;
   }
 
-  .footer-col p {
-    margin: 0;
-    font-family: var(--mono);
-    font-size: 12px;
-    line-height: 1.9;
-    color: var(--muted);
+  .line {
+    font-size: 1rem;
+    line-height: 1.65;
+    margin: 0 0 2.25rem;
   }
+
+  .mail {
+    font-family: var(--mono);
+    font-size: 13px;
+    letter-spacing: 0.02em;
+    margin: 0;
+  }
+
+  .mail a {
+    color: var(--ink);
+    text-decoration: none;
+    border-bottom: 1px solid var(--rule);
+    padding-bottom: 2px;
+  }
+
+  .mail a:hover { color: var(--ox); border-bottom-color: var(--ox); }
+  .mail a:focus-visible { outline: 2px solid var(--ox); outline-offset: 3px; }
 </style>
 </head>
 <body>
 
-<header class="nav">
-  <div class="nav-inner"><span class="nav-word">Mesai Research</span></div>
-</header>
-
 <main>
-  <section class="hero">
-    <h1>Research and consultancy.</h1>
-    <hr class="rule-ox">
-    <p class="sub">We work with companies and institutions. Engagements are arranged directly.</p>
-    <p class="label">Correspondence</p>
-    <p class="contact-mail"><a href="mailto:iletisim@mesai.dev">iletisim@mesai.dev</a></p>
-  </section>
+  <p class="word">Mesai Research</p>
+  <p class="line">We provide services for advanced specialized computational analysis, monitoring, and software systems.</p>
+  <p class="mail"><a href="mailto:iletisim@mesai.dev">iletisim@mesai.dev</a></p>
 </main>
-
-<footer class="footer">
-  <div class="footer-inner">
-    <span class="footer-word">Mesai Research</span>
-    <div class="footer-col">
-      <p>Mesai Araştırma ve Danışmanlık Limited Şirketi</p>
-    </div>
-  </div>
-</footer>
 
 </body>
 </html>
