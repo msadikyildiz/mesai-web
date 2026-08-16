@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mesai Research</title>
+<meta name="description" content="Mesai Araştırma ve Danışmanlık Ltd. Şti. — research and consultancy services for companies and institutions. İstanbul, Türkiye.">
+<link rel="canonical" href="https://mesai.dev/">
+<meta property="og:title" content="Mesai Research">
+<meta property="og:description" content="Research and consultancy services for companies and institutions. İstanbul, Türkiye.">
+<meta property="og:url" content="https://mesai.dev/">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23121417'/><text x='16' y='23' font-family='Georgia,serif' font-size='19' fill='%23C25A2E' text-anchor='middle'>M</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #F3F0E9;
+    --paper-deep: #E8E3D8;
+    --ink: #16181B;
+    --ink-soft: #4A4E55;
+    --ink-faint: #8A8D93;
+    --accent: #B04A22;
+    --rule: rgba(22, 24, 27, 0.14);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper: #101215;
+      --paper-deep: #16191D;
+      --ink: #ECE7DD;
+      --ink-soft: #A7ABB2;
+      --ink-faint: #6F747B;
+      --accent: #D9743F;
+      --rule: rgba(236, 231, 221, 0.16);
+    }
+  }
+
+  * { box-sizing: border-box; }
+
+  html, body { height: 100%; }
+
+  body {
+    margin: 0;
+    background: var(--paper);
+    background-image:
+      radial-gradient(120% 80% at 12% 0%, var(--paper-deep) 0%, transparent 62%),
+      radial-gradient(90% 70% at 100% 100%, var(--paper-deep) 0%, transparent 55%);
+    color: var(--ink);
+    font-family: "IBM Plex Sans", "Helvetica Neue", sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .wrap {
+    flex: 1 0 auto;
+    width: 100%;
+    max-width: 46rem;
+    margin: 0 auto;
+    padding: 4rem 1.5rem 3rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    animation: rise 900ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  }
+
+  @keyframes rise {
+    from { opacity: 0; transform: translateY(14px); }
+    to   { opacity: 1; transform: none; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .wrap { animation: none; }
+  }
+
+  h1 {
+    font-family: "Instrument Serif", Georgia, serif;
+    font-weight: 400;
+    font-size: clamp(3rem, 9vw, 5.25rem);
+    line-height: 0.95;
+    letter-spacing: -0.015em;
+    margin: 0;
+  }
+
+  h1 .mark {
+    display: block;
+    color: var(--ink);
+  }
+
+  h1 .mark em {
+    font-style: italic;
+    color: var(--accent);
+  }
+
+  .rule {
+    width: 3.5rem;
+    height: 2px;
+    background: var(--accent);
+    border: 0;
+    margin: 2rem 0 1.75rem;
+  }
+
+  .lede {
+    font-size: clamp(1.0625rem, 2.2vw, 1.1875rem);
+    color: var(--ink-soft);
+    max-width: 34rem;
+    margin: 0;
+  }
+
+  .contact {
+    margin-top: 3rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 2.5rem;
+    font-size: 0.9375rem;
+  }
+
+  .contact a {
+    color: var(--ink);
+    text-decoration: none;
+    border-bottom: 1px solid var(--rule);
+    padding-bottom: 2px;
+    transition: color 160ms ease, border-color 160ms ease;
+  }
+
+  .contact a:hover,
+  .contact a:focus-visible {
+    color: var(--accent);
+    border-color: var(--accent);
+  }
+
+  footer {
+    flex-shrink: 0;
+    border-top: 1px solid var(--rule);
+    margin: 0 auto;
+    width: 100%;
+    max-width: 46rem;
+    padding: 1.5rem 1.5rem 3rem;
+    color: var(--ink-faint);
+    font-size: 0.8125rem;
+    line-height: 1.7;
+  }
+
+  footer .legal-name {
+    color: var(--ink-soft);
+  }
+
+  footer p { margin: 0; }
+</style>
+</head>
+<body>
+
+<main class="wrap">
+  <h1><span class="mark">Mesai <em>Research</em></span></h1>
+
+  <hr class="rule">
+
+  <p class="lede">
+    We provide research and consultancy services to companies and institutions.
+    Engagements are arranged directly.
+  </p>
+
+  <div class="contact">
+    <a href="mailto:iletisim@mesai.dev">iletisim@mesai.dev</a>
+    <a href="tel:+905303261809">+90 530 326 18 09</a>
+  </div>
+</main>
+
+<footer>
+  <p class="legal-name">Mesai Araştırma ve Danışmanlık Limited Şirketi</p>
+  <p>Kısıklı Mah. Erdiller Şerefi Sok. No: 4 İç Kapı No: 4, Üsküdar / İstanbul, Türkiye</p>
+  <p>İstanbul Ticaret Sicil No 1104235 · Mersis 0465160903700001</p>
+</footer>
+
+</body>
+</html>
